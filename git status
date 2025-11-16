@@ -1,0 +1,68 @@
+[33mcommit 19e1c5509592ab4033cc9497fd1f436a892d197a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mupdate_dune[m[33m)[m
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Fri Oct 31 00:53:53 2025 -0600
+
+    I: Dune_update_2
+
+[33mcommit e9b30925cdc55f2b38618d3832789d29f70b7715[m
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Fri Oct 31 00:52:20 2025 -0600
+
+    H: Dune_update_1
+
+[33mcommit 2652be2c85007a185b3ede6a2192f16ac9df71ac[m[33m ([m[1;32mmain[m[33m)[m
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Thu Oct 30 18:34:08 2025 -0600
+
+    G: Updated Titles
+
+[33mcommit ed59f00db3aa8d838269f2768914b994da53ebeb[m
+Merge: 0f1c946 1515889
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Thu Oct 30 18:28:13 2025 -0600
+
+    F: Merge branch 'add_classics'
+
+[33mcommit 0f1c946ca8e28df59951b6056148c25427492044[m
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Thu Oct 30 18:23:21 2025 -0600
+
+    E: conetnts_updated
+
+[33mcommit 1515889b3f8fde13bb291e5f127418e1203d05b3[m
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Thu Oct 30 17:59:05 2025 -0600
+
+    D: Classics
+
+[33mcommit 4baccf34a7207c7359fba7bae365fabb2915720e[m
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Wed Oct 29 16:53:15 2025 -0600
+
+    I dont even know
+
+[33mcommit 01000e3eb32f254c126b018a82945b462d4702af[m
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Wed Oct 29 16:46:10 2025 -0600
+
+    Revert "C:add quotes."
+    
+    This reverts commit a16ee1dde14b0c5b806fcb401b94526ab3645914.
+
+[33mcommit a16ee1dde14b0c5b806fcb401b94526ab3645914[m
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Wed Oct 29 16:08:52 2025 -0600
+
+    C:add quotes.
+
+[33mcommit 2bcb99c4016609cda8352eb0943f70d01eda945a[m
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Wed Oct 29 15:50:11 2025 -0600
+
+    B:add titles.
+
+[33mcommit c5b856e7562c8e384cb7174e7da8acb8a755e99b[m
+Author: nikwalbert-collab <nikwalbert@gmail.com>
+Date:   Sun Oct 26 13:28:03 2025 -0600
+
+    A: add contents.md
